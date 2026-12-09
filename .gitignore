@@ -1,0 +1,15 @@
+# 模型权重与生成产物不入库
+models/
+input/
+output/
+temp/
+user/
+__pycache__/
+*.safetensors
+*.ckpt
+*.mp4
+*.webm
+
+# 系统文件
+Thumbs.db
+.DS_Store
